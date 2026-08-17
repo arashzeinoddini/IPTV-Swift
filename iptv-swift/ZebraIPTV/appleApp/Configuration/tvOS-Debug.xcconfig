@@ -1,0 +1,30 @@
+//
+//  Config.xcconfig
+//  Apple App Configuration
+//
+//  Configuration for tvOS and iOS targets
+
+#include? "Pods/Target Support Files/Pods-appleApp-tvOS/Pods-appleApp-tvOS.debug.xcconfig"
+#include? "Pods/Target Support Files/Pods-appleApp-tvOS/Pods-appleApp-tvOS.release.xcconfig"
+
+PRODUCT_NAME = appleApp-tvOS
+PRODUCT_BUNDLE_IDENTIFIER = ir.zebraiptv.appleApp.tvOS
+MARKETING_VERSION = 1.0
+CURRENT_PROJECT_VERSION = 4
+
+// tvOS Deployment Target
+TVOS_DEPLOYMENT_TARGET = 18.0
+
+// Build Settings
+SWIFT_VERSION = 5.0
+SWIFT_OPTIMIZATION_LEVEL = -Onone
+SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG
+
+// Framework Search Paths
+FRAMEWORK_SEARCH_PATHS = $(inherited) "${SRCROOT}/../shared/build/bin/tvosSimulatorArm64/debugFramework" "${SRCROOT}/../shared/build/bin/tvosArm64/debugFramework"
+
+// Header Search Paths
+HEADER_SEARCH_PATHS = $(inherited) "${SRCROOT}/../shared/build/bin/tvosSimulatorArm64/debugFramework/Headers" "${SRCROOT}/../shared/build/bin/tvosArm64/debugFramework/Headers"
+
+// Other Linker Flags
+OTHER_LDFLAGS = $(inherited) -framework Shared

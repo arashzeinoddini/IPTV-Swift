@@ -1,0 +1,8 @@
+{
+  "status": 200,
+  "success": true,
+  "results": {
+    "data": [{ "id": "c9", "key": "because_you_watched", "name": "Because You Watched", "type": "collection" }],
+    "pagination": { "page": 3, "perPage": 5, "totalItems": 14, "total": 3, "hasNext": true }
+  }
+}

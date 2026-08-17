@@ -1,0 +1,25 @@
+{
+  "status": 200,
+  "success": true,
+  "message": "OK",
+  "results": {
+    "data": {
+      "email": "partial@example.com",
+      "selectedPlaylist": {
+        "id": "pl_2",
+        "userId": "u_2",
+        "providerUrl": "http://provider.example.com:8080",
+        "title": "Partial Playlist",
+        "isSelected": true,
+        "status": "pending",
+        "active_cons": 0,
+        "max_connections": 1,
+        "is_trial": "true"
+      },
+      "subscription": {
+        "tier": "subscriber",
+        "plan": { "name": "No id plan" }
+      }
+    }
+  }
+}

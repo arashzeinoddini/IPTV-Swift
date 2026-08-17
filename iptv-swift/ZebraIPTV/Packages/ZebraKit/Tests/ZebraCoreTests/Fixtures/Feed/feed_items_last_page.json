@@ -1,0 +1,8 @@
+{
+  "status": 200,
+  "success": true,
+  "results": {
+    "data": [{ "id": "z1", "tmdbId": 77, "name": "Last One", "type": "movie" }],
+    "pagination": { "page": 5, "perPage": 10, "totalItems": 42, "total": 5, "hasNext": false }
+  }
+}

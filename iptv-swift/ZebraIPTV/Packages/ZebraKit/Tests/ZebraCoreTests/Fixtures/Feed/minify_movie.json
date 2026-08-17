@@ -1,0 +1,25 @@
+{
+  "status": 200,
+  "success": true,
+  "message": "ok",
+  "results": {
+    "data": {
+      "tmdbId": 550,
+      "type": "movie",
+      "title": "Fight Club",
+      "overview": "An insomniac office worker forms an underground fight club.",
+      "posterPath": "/poster-550.jpg",
+      "backdropPath": "/backdrop-550.jpg",
+      "originalLanguage": "en",
+      "voteAverage": 8.44,
+      "genres": [
+        { "id": 18, "name": "Drama" },
+        { "id": 53, "name": "Thriller" },
+        { "name": "Cult" }
+      ],
+      "releaseDate": "1999-10-15",
+      "year": 1999,
+      "runtime": 139
+    }
+  }
+}

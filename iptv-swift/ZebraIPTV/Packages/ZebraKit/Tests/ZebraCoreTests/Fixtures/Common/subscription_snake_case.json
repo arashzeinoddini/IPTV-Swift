@@ -1,0 +1,13 @@
+{
+  "tier": "subscriber",
+  "status": "trialing",
+  "provider": "revenuecat",
+  "plan": null,
+  "current_period_start": 1768320714,
+  "current_period_end": 1799856714000,
+  "cancel_at_period_end": "true",
+  "canceled_at": null,
+  "is_on_free_trial": "true",
+  "has_used_free_trial": false,
+  "has_active_subscription": true
+}

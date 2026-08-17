@@ -1,0 +1,31 @@
+{
+  "status": 200,
+  "success": true,
+  "results": {
+    "data": [
+      {
+        "id": "i1",
+        "tmdbId": 550,
+        "name": "Fight Club",
+        "poster": "/poster-550.jpg",
+        "backdrop": "/backdrop-550.jpg",
+        "type": "movie",
+        "isPlayable": true,
+        "watchProgress": { "watchId": 9001, "watchTime": 1800, "season": null, "episode": null }
+      },
+      {
+        "tmdbId": "1399",
+        "title": "Game of Thrones",
+        "posterPath": "/poster-1399.jpg",
+        "type": "series",
+        "isPlayable": false
+      },
+      { "id": "i3", "name": "Comedy", "type": "genres", "description": "Funny things" },
+      { "id": "i4", "name": "Tilda Swinton", "type": "persons", "profilePath": "/tilda.jpg" },
+      { "id": "i5", "name": "BBC One", "type": "lives", "streamId": 4242 },
+      { "id": "i6", "name": "Broken", "type": "quasar" },
+      { "type": "movie" }
+    ],
+    "pagination": { "page": 1, "perPage": 10, "totalItems": 42, "total": 5, "hasNext": true }
+  }
+}

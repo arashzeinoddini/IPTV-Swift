@@ -1,0 +1,71 @@
+{
+  "status": 200,
+  "success": true,
+  "message": "OK",
+  "results": {
+    "data": {
+      "email": "test@example.com",
+      "firstName": "Test",
+      "lastName": null,
+      "createdAt": "2026-01-12T18:33:27.628Z",
+      "selectedPlaylist": {
+        "id": "pl_1",
+        "userId": "u_1",
+        "providerUrl": "http://provider.example.com:8080",
+        "title": "My Playlist",
+        "isSelected": true,
+        "status": "success",
+        "expireAt": "2026-04-15T22:00:00.000Z",
+        "vodCount": 1200,
+        "seriesCount": 300,
+        "liveCount": 4500,
+        "sameGroupId": "grp_1",
+        "errorMessage": null,
+        "lastSyncAt": "2026-01-12T18:00:00.000Z",
+        "createdAt": "2026-01-01T00:00:00.000Z",
+        "updatedAt": "2026-01-12T18:00:00.000Z",
+        "timezone": "Europe/Berlin",
+        "rtmp_port": "",
+        "https_port": "",
+        "timestamp_now": 1768320714,
+        "server_protocol": "http",
+        "exp_date": "",
+        "is_trial": false,
+        "password": "pw",
+        "username": "user",
+        "created_at": "2026-01-01T00:00:00.000Z",
+        "active_cons": "0",
+        "max_connections": "1",
+        "allowed_output_formats": ["m3u8", "ts"]
+      },
+      "subscription": {
+        "tier": "subscriber",
+        "status": "active",
+        "provider": "stripe",
+        "plan": {
+          "id": "plan_monthly",
+          "name": "Monthly",
+          "amountCents": 999,
+          "compareAtAmountCents": null,
+          "currency": "eur",
+          "interval": "month",
+          "intervalCount": 1,
+          "provider": "stripe",
+          "providerProductId": "prod_123",
+          "revenuecatEntitlementId": null,
+          "description": null
+        },
+        "currentPeriodStart": "2026-01-01T00:00:00.000Z",
+        "currentPeriodEnd": "2026-02-01T00:00:00.000Z",
+        "cancelAtPeriodEnd": false,
+        "canceledAt": null,
+        "isOnFreeTrial": false,
+        "hasUsedFreeTrial": true,
+        "hasActiveSubscription": true
+      },
+      "isFirstTimeLogin": false,
+      "isOnFreeTrial": false,
+      "hasUsedFreeTrial": true
+    }
+  }
+}

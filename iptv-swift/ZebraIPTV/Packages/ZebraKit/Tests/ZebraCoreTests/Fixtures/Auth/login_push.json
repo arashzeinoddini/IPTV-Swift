@@ -1,0 +1,20 @@
+{
+  "push": {
+    "channel": "login:lr_abc123",
+    "pub": {
+      "data": {
+        "type": "login",
+        "token": "jwt_token",
+        "user": {
+          "id": "u_1",
+          "email": "test@example.com",
+          "firstName": "Test",
+          "lastName": "User",
+          "role": "user",
+          "isFirstTimeLogin": true,
+          "hasPlaylist": false
+        }
+      }
+    }
+  }
+}

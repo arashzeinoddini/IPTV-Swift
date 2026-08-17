@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- This app is tvOS only. Autocreation off, so Xcode cannot invent a scheme for the two dead
+	     targets still in the pbxproj (appleApp-macOS, appleApp-iOS) — without it, deleting the
+	     misleading appleApp-macOS scheme buys nothing, because the next Xcode launch puts an
+	     autocreated one back and `xcodebuild -list` reads as if this shipped on three platforms.
+
+	     ⚠️ This copy is the PROJECT container's, and it is the only one that can be committed:
+	     `.gitignore` has `*.xcworkspace`, so `appleApp.xcworkspace` — the one CocoaPods generates and
+	     the one every build here passes to `-workspace` — is untracked, and a setting placed in it
+	     lives on one machine and dies with the next `git clean`. The durable fix is removing the two
+	     targets; see refactor-flow/SWIFT_ARCHITECTURE.md §0. -->
+	<key>IDEWorkspaceSharedSettings_AutocreateContextsIfNeeded</key>
+	<false/>
+</dict>
+</plist>

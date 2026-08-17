@@ -1,0 +1,21 @@
+{
+  "status": 200,
+  "success": true,
+  "results": {
+    "data": {
+      "tmdbId": 1399,
+      "type": "series",
+      "title": "Game of Thrones",
+      "overview": "Nine noble families fight for control.",
+      "backdropPath": "/backdrop-1399.jpg",
+      "originalLanguage": "en",
+      "voteAverage": "8.4",
+      "genres": [],
+      "firstAirDate": "2011-04-17",
+      "numberOfSeasons": 8,
+      "numberOfEpisodes": 73,
+      "watchProgress": { "watchId": 7, "season": 2, "episode": 5, "current": 600, "duration": 3600 },
+      "defaultEpisode": { "tmdbId": 63056, "name": "The North Remembers", "runtime": 53 }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+//
+//  Config.xcconfig
+//  Apple App Configuration
+//
+//  Configuration for iOS target
+
+#include? "Pods/Target Support Files/Pods-appleApp-iOS/Pods-appleApp-iOS.debug.xcconfig"
+#include? "Pods/Target Support Files/Pods-appleApp-iOS/Pods-appleApp-iOS.release.xcconfig"
+
+PRODUCT_NAME = appleApp-iOS
+PRODUCT_BUNDLE_IDENTIFIER = ir.zebraiptv.appleApp.iOS
+MARKETING_VERSION = 1.0
+CURRENT_PROJECT_VERSION = 1
+
+// iOS Deployment Target - iOS 18 minimum
+IPHONEOS_DEPLOYMENT_TARGET = 18.0
+
+// Build Settings
+SWIFT_VERSION = 5.0
+SWIFT_OPTIMIZATION_LEVEL = -Onone
+SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG
+
+// Framework Search Paths
+FRAMEWORK_SEARCH_PATHS = $(inherited) "${SRCROOT}/../shared/build/bin/iosSimulatorArm64/debugFramework" "${SRCROOT}/../shared/build/bin/iosArm64/debugFramework"
+
+// Header Search Paths
+HEADER_SEARCH_PATHS = $(inherited) "${SRCROOT}/../shared/build/bin/iosSimulatorArm64/debugFramework/Headers" "${SRCROOT}/../shared/build/bin/iosArm64/debugFramework/Headers"
+
+// Other Linker Flags
+OTHER_LDFLAGS = $(inherited) -framework Shared

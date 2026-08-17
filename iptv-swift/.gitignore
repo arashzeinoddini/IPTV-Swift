@@ -1,0 +1,45 @@
+# macOS
+.DS_Store
+
+# Xcode user data / junk
+xcuserdata/
+*.xccheckout
+*.xcuserstate
+*.moved-aside
+
+# Build outputs
+DerivedData/
+build/
+*.xcarchive
+
+# Workspace
+*.xcworkspace
+
+# SwiftPM
+.swiftpm/
+.build/
+
+# CocoaPods
+Pods/
+
+# Carthage
+Carthage/Build/
+# Carthage/Checkouts
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output
+
+# Archives / Symbols
+*.ipa
+*.dSYM
+*.dSYM.zip
+
+# Logs / misc
+*.log
+
+# Claude Code working directory
+.claude/
+**/.claude/

@@ -1,0 +1,18 @@
+{
+  "status": 200,
+  "success": true,
+  "message": "OK",
+  "results": {
+    "data": {
+      "email": "guest@example.com",
+      "firstName": "Guest",
+      "lastName": null,
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "selectedPlaylist": null,
+      "subscription": null,
+      "isFirstTimeLogin": true,
+      "isOnFreeTrial": false,
+      "hasUsedFreeTrial": false
+    }
+  }
+}

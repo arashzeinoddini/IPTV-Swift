@@ -1,0 +1,4 @@
+{
+  "message": "The given data was invalid.",
+  "errors": ["Email is required.", "Email must be a valid address."]
+}

@@ -1,0 +1,6 @@
+{
+  "status": 200,
+  "success": true,
+  "message": "OK",
+  "results": { "data": { "token": "jwt_token", "user": { "id": "u_1", "email": "test@example.com", "role": "user" } } }
+}

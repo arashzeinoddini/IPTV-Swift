@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Scheme
+   version = "1.7">
+   <BuildAction
+      parallelizeBuildables = "YES"
+      buildImplicitDependencies = "YES">
+      <BuildActionEntries>
+         <BuildActionEntry
+            buildForTesting = "YES"
+            buildForRunning = "YES"
+            buildForProfiling = "YES"
+            buildForArchiving = "YES"
+            buildForAnalyzing = "YES">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "TVTARGET001"
+               BuildableName = "appleApp-tvOS.app"
+               BlueprintName = "appleApp-tvOS"
+               ReferencedContainer = "container:appleApp.xcodeproj">
+            </BuildableReference>
+         </BuildActionEntry>
+      </BuildActionEntries>
+   </BuildAction>
+   <TestAction
+      buildConfiguration = "Debug"
+      selectedDebuggerIdentifier = "Xcode.DebuggerFoundation.Debugger.LLDB"
+      selectedLauncherIdentifier = "Xcode.DebuggerFoundation.Launcher.LLDB"
+      shouldUseLaunchSchemeArgsEnv = "YES"
+      shouldAutocreateTestPlan = "YES">
+   </TestAction>
+   <LaunchAction
+      buildConfiguration = "Debug"
+      selectedDebuggerIdentifier = "Xcode.DebuggerFoundation.Debugger.LLDB"
+      selectedLauncherIdentifier = "Xcode.DebuggerFoundation.Launcher.LLDB"
+      launchStyle = "0"
+      useCustomWorkingDirectory = "NO"
+      ignoresPersistentStateOnLaunch = "NO"
+      debugDocumentVersioning = "YES"
+      debugServiceExtension = "internal"
+      allowLocationSimulation = "YES">
+      <BuildableProductRunnable
+         runnableDebuggingMode = "0">
+         <BuildableReference
+            BuildableIdentifier = "primary"
+            BlueprintIdentifier = "TVTARGET001"
+            BuildableName = "appleApp-tvOS.app"
+            BlueprintName = "appleApp-tvOS"
+            ReferencedContainer = "container:appleApp.xcodeproj">
+         </BuildableReference>
+      </BuildableProductRunnable>
+      <CommandLineArguments>
+         <CommandLineArgument
+            argument = "-ZebraMPVPlayer"
+            isEnabled = "NO">
+         </CommandLineArgument>
+      </CommandLineArguments>
+   </LaunchAction>
+   <ProfileAction
+      buildConfiguration = "Release"
+      shouldUseLaunchSchemeArgsEnv = "YES"
+      savedToolIdentifier = ""
+      useCustomWorkingDirectory = "NO"
+      debugDocumentVersioning = "YES">
+   </ProfileAction>
+   <AnalyzeAction
+      buildConfiguration = "Debug">
+   </AnalyzeAction>
+   <ArchiveAction
+      buildConfiguration = "Release"
+      revealArchiveInOrganizer = "YES">
+      <PreActions>
+         <ExecutionAction
+            ActionType = "Xcode.IDEStandardExecutionActionsCore.ExecutionActionType.ShellScriptAction">
+            <ActionContent
+               title = "Increment Build Number"
+               scriptText = "echo &quot;========================================&quot;&#10;echo &quot;PRE-ACTION: Starting build number increment&quot;&#10;echo &quot;========================================&quot;&#10;PROJECT_FILE=&quot;${SRCROOT}/appleApp.xcodeproj/project.pbxproj&quot;&#10;echo &quot;Looking for project file at: ${PROJECT_FILE}&quot;&#10;if [ ! -f &quot;${PROJECT_FILE}&quot; ]; then&#10;  echo &quot;ERROR: Could not find project.pbxproj&quot;&#10;  echo &quot;SRCROOT is: ${SRCROOT}&quot;&#10;  exit 1&#10;fi&#10;CURRENT_BUILD=$(grep -A 50 &quot;TVRELEASE001&quot; &quot;${PROJECT_FILE}&quot; | grep &quot;CURRENT_PROJECT_VERSION = &quot; | awk &apos;{print $3}&apos; | tr -d &apos;;&apos; | tr -d &apos; &apos;)&#10;if [ -z &quot;$CURRENT_BUILD&quot; ]; then&#10;  CURRENT_BUILD=$(grep -A 50 &quot;TVDEBUG001&quot; &quot;${PROJECT_FILE}&quot; | grep &quot;CURRENT_PROJECT_VERSION = &quot; | awk &apos;{print $3}&apos; | tr -d &apos;;&apos; | tr -d &apos; &apos;)&#10;fi&#10;if [ -z &quot;$CURRENT_BUILD&quot; ] || [ &quot;$CURRENT_BUILD&quot; = &quot;CURRENT_PROJECT_VERSION&quot; ]; then&#10;  echo &quot;ERROR: Could not find CURRENT_PROJECT_VERSION&quot;&#10; exit 1&#10;fi&#10;NEW_BUILD=$((CURRENT_BUILD + 1))&#10;echo &quot;&#x1f680; Incrementing tvOS build number from ${CURRENT_BUILD} to ${NEW_BUILD}&quot;&#10;if [[ &quot;$OSTYPE&quot; == &quot;darwin&quot;* ]]; then&#10;  sed -i &apos;&apos; &quot;s/CURRENT_PROJECT_VERSION = ${CURRENT_BUILD};/CURRENT_PROJECT_VERSION = ${NEW_BUILD};/g&quot; &quot;${PROJECT_FILE}&quot;&#10;else&#10;  sed -i &quot;s/CURRENT_PROJECT_VERSION = ${CURRENT_BUILD};/CURRENT_PROJECT_VERSION = ${NEW_BUILD};/g&quot; &quot;${PROJECT_FILE}&quot;&#10;fi&#10;echo &quot;&#x2705; Build number updated to ${NEW_BUILD}&quot;&#10;echo &quot;========================================&quot;&#10;">
+               <EnvironmentBuildable>
+                  <BuildableReference
+                     BuildableIdentifier = "primary"
+                     BlueprintIdentifier = "TVTARGET001"
+                     BuildableName = "appleApp-tvOS.app"
+                     BlueprintName = "appleApp-tvOS"
+                     ReferencedContainer = "container:appleApp.xcodeproj">
+                  </BuildableReference>
+               </EnvironmentBuildable>
+            </ActionContent>
+         </ExecutionAction>
+      </PreActions>
+   </ArchiveAction>
+</Scheme>

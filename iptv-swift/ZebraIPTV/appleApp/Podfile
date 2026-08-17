@@ -1,0 +1,42 @@
+source 'https://cdn.cocoapods.org/'
+
+# **This app is tvOS only.** Owner, 2026-08-10: *"Swift is only for tvOS for now."*
+#
+# There were `appleApp-macOS` and `appleApp-iOS` blocks here declaring `platform :macos, '10.9'`
+# and `platform :ios, '8.4'` — deployment targets from 2013 and 2014 — and **neither declared a
+# single pod**. All they produced was a `Pods-appleApp-macOS` / `Pods-appleApp-iOS` aggregate each,
+# a `[CP] Check Pods Manifest.lock` phase on a target nobody builds, and two more entries in
+# `xcodebuild -list` that read as if this app shipped on three platforms.
+#
+# The dead `appleApp-macOS` / `appleApp-iOS` **targets are still in the pbxproj** — see
+# `refactor-flow/SWIFT_ARCHITECTURE.md` §"tvOS only" for why they were left and what removing them
+# would cost.
+target 'appleApp-tvOS' do
+    platform :tvos, '10.2'
+pod "GCDWebServer", :modular_headers => true
+end
+
+post_install do |installer|
+  # Disable user script sandboxing so CocoaPods embed scripts can access frameworks (fixes rsync sandbox denials).
+  installer.pods_project.build_configurations.each do |config|
+    config.build_settings['ENABLE_USER_SCRIPT_SANDBOXING'] = 'NO'
+  end
+
+  installer.pods_project.targets.each do |target|
+    target.build_configurations.each do |config|
+      config.build_settings['ENABLE_USER_SCRIPT_SANDBOXING'] = 'NO'
+    end
+  end
+
+  installer.aggregate_targets.each do |aggregate_target|
+    aggregate_target.user_project.build_configurations.each do |config|
+      config.build_settings['ENABLE_USER_SCRIPT_SANDBOXING'] = 'NO'
+    end
+
+    aggregate_target.user_project.native_targets.each do |native_target|
+      native_target.build_configurations.each do |config|
+        config.build_settings['ENABLE_USER_SCRIPT_SANDBOXING'] = 'NO'
+      end
+    end
+  end
+end

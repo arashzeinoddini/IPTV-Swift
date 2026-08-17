@@ -1,0 +1,11 @@
+{
+  "status": 200,
+  "success": true,
+  "message": "Login link sent",
+  "results": {
+    "loginRequestId": "lr_abc123",
+    "centrifugoToken": "cent_tok",
+    "centrifugoChannel": "login:lr_abc123",
+    "centrifugoWsUrl": "wss://centrifugo.example.com/connection/websocket"
+  }
+}

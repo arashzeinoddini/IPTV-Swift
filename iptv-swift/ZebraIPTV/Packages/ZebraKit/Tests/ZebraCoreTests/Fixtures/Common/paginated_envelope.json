@@ -1,0 +1,9 @@
+{
+  "status": 200,
+  "success": true,
+  "message": "OK",
+  "results": {
+    "data": ["a", "b", "c"],
+    "pagination": { "total": 7, "page": 2, "perPage": 10, "totalItems": 63, "hasNext": true }
+  }
+}

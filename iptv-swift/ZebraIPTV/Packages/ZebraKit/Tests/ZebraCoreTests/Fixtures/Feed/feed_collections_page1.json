@@ -1,0 +1,15 @@
+{
+  "status": 200,
+  "success": true,
+  "message": "ok",
+  "results": {
+    "data": [
+      { "id": "c1", "key": "continue_watching", "name": "Continue Watching", "type": "collection" },
+      { "id": "c2", "key": "top_10_movies", "name": "Top 10 Movies This Week", "type": "collection" },
+      { "id": "c3", "key": "browse_by_genre", "name": "Browse by genre", "type": "category" },
+      { "id": "c4", "key": "favorites", "name": "My Favorites", "type": "collection" },
+      { "key": "trending" }
+    ],
+    "pagination": { "page": 1, "perPage": 5, "totalItems": 14, "total": 3, "hasNext": true }
+  }
+}

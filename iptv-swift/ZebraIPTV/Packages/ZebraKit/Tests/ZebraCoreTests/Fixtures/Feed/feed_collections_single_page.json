@@ -1,0 +1,8 @@
+{
+  "status": 200,
+  "success": true,
+  "results": {
+    "data": [{ "id": "c1", "key": "trending", "name": "Trending", "type": "collection" }],
+    "pagination": { "page": 1, "perPage": 5, "totalItems": 3, "total": 1, "hasNext": true }
+  }
+}
